@@ -1,0 +1,10 @@
+Polymorphism
+Strategy Pattern — runtime algorithm switching via base pointer
+Factory Pattern — object creation without exposing concrete type
+
+Encapsulation – Real-World Patterns
+Java Beans style → Private data + Public getters/setters
+Immutable classes → No setter, सिर्फ constructor में value set
+PImpl idiom → C++ में header file से implementation details hide करना
+
+

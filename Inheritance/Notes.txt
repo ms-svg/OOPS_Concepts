@@ -1,0 +1,13 @@
+एक class (child/derived) दूसरी class (parent/base) की properties और methods को reuse कर सकती है। 
+code reuse + relationship building in inheritance.
+
+Construction:
+Parent/Base class का constructor सबसे पहले call होता है, फिर Derived का।
+Destruction:
+Derived class का destructor सबसे पहले call होता है, फिर Base का।
+ये sequence LIFO (Last In, First Out) stack जैसा है:
+
+Polymorphic base classes हमेशा virtual destructor रखनी चाहिए।
+
+
+

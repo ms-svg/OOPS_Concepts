@@ -1,0 +1,22 @@
+If we use getter/setter for all things then external code can corrupt our code.
+-> Provide specific access like incrementX() -> x++ instead of functions like setX and all.
+
+Accidental access specifier mistake
+अगर accidentally member public कर दिया, तो encapsulation टूट जाती है।
+
+Mutable keyword trap ->
+class Test {
+private:
+    mutable int counter = 0;
+public:
+    void getSomething() const { counter++; } // allowed because of mutable
+};
+If we use mutable and in function const is used then still counter can increment because it is mutable declared.
+
+अगर कोई method const है, तो compiler guarantee देता है कि object के किसी भी data member को modify नहीं करेगा।
+
+How to protect data	is encapsulation 
+What to expose, what to hide is abstraction.
+
+Why mutable weaken encapsulation: 
+Const method theoretically object को modify नहीं करता, लेकिन mutable allow कर देता है → const का contract टूट सकता है।
